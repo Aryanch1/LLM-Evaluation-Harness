@@ -1,0 +1,8 @@
+{"id":"q1","prompt":"What is the capital of France?","expected":"Paris is the capital of France.","keywords":["Paris","France"],"minLength":5,"maxLength":300}
+{"id":"q2","prompt":"What is the boiling point of water at sea level?","expected":"Water boils at 100 degrees Celsius at sea level.","keywords":["100","Celsius"],"minLength":5,"maxLength":300}
+{"id":"q3","prompt":"Who wrote Romeo and Juliet?","expected":"William Shakespeare wrote Romeo and Juliet.","keywords":["Shakespeare"],"minLength":5,"maxLength":300}
+{"id":"q4","prompt":"What is the chemical symbol for gold?","expected":"The chemical symbol for gold is Au.","keywords":["Au"],"minLength":5,"maxLength":300}
+{"id":"q5","prompt":"How many planets are in the solar system?","expected":"There are eight planets in the solar system.","keywords":["eight","planets"],"minLength":5,"maxLength":300}
+{"id":"q6","prompt":"What is the speed of light?","expected":"The speed of light is about 300000 kilometres per second.","keywords":["300000","kilometres"],"minLength":5,"maxLength":300}
+{"id":"q7","prompt":"Explain photosynthesis in one sentence.","expected":"Photosynthesis converts sunlight, water and carbon dioxide into oxygen and glucose.","keywords":["sunlight","carbon dioxide","oxygen"],"minLength":5,"maxLength":300}
+{"id":"q8","prompt":"What is the largest ocean on Earth?","expected":"The Pacific Ocean is the largest ocean on Earth.","keywords":["Pacific"],"minLength":5,"maxLength":300}
